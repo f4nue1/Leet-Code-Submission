@@ -1,9 +1,13 @@
-# Last updated: 7/3/2026, 2:03:45 PM
+# Last updated: 12/30/2026, 10:13:31 PM
 1class Solution:
 2    def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
-3        group = defaultdict(list)
-4        for s in strs:
-5            key = "".join(sorted(s))
-6            group[key].append(s)
+3        dic = {}
+4
+5        for word in strs:
+6            key = "".join(sorted(word))
 7
-8        return list(group.values())
+8            if key not in dic:
+9                dic[key] = []
+10            dic[key].append(word)
+11
+12        return list(dic.values())
