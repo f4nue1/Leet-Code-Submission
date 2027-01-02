@@ -1,4 +1,4 @@
-# Last updated: 12/30/2026, 10:13:31 PM
+# Last updated: 1/1/2027, 10:00:15 PM
 1class Solution:
 2    def groupAnagrams(self, strs: List[str]) -> List[List[str]]:
 3        dic = {}
@@ -9,5 +9,6 @@
 8            if key not in dic:
 9                dic[key] = []
 10            dic[key].append(word)
-11
-12        return list(dic.values())
+11        return list(dic.values())
+12
+13       
